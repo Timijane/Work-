@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web Development & AI Automation Curriculum</title>
+<style>
+@page { 
+    size: A4; 
+    margin: 15mm; 
+    background-color: #f8fafc; 
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    color: #334155; 
+    line-height: 1.4; 
+    font-size: 10pt; 
+    margin: 0; 
+    padding: 0; 
+    background-color: #f8fafc;
+}
+.container { 
+    background-color: #ffffff; 
+    padding: 30px 35px; 
+    max-width: 800px; 
+    margin: 20px auto; 
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
+    border-top: 6px solid #0f172a;
+}
+h1 { 
+    font-size: 22pt; 
+    color: #0f172a; 
+    margin: 0 0 5px 0; 
+    text-align: center; 
+    text-transform: uppercase; 
+    letter-spacing: 0.5px; 
+}
+.subtitle { 
+    font-size: 10.5pt; 
+    color: #2563eb; 
+    text-align: center; 
+    margin: 0 0 20px 0; 
+    font-weight: 600; 
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.divider {
+    border-top: 2px solid #e2e8f0;
+    margin: 20px 0;
+}
+h2.stage-title {
+    font-size: 14pt;
+    color: #ffffff;
+    background-color: #0f172a;
+    padding: 6px 12px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    page-break-after: avoid;
+}
+h3.module-title {
+    font-size: 11pt;
+    color: #1e3a8a;
+    border-bottom: 1px solid #bfdbfe;
+    padding-bottom: 3px;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    page-break-after: avoid;
+}
+.goal-box {
+    background-color: #f1f5f9;
+    border-left: 4px solid #64748b;
+    padding: 8px 12px;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+.project-box {
+    background-color: #eff6ff;
+    border: 1px dashed #2563eb;
+    padding: 12px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    page-break-inside: avoid;
+}
+.project-box strong {
+    color: #1d4ed8;
+    text-transform: uppercase;
+    font-size: 9pt;
+    display: block;
+    margin-bottom: 4px;
+}
+ul { 
+    margin-top: 0; 
+    margin-bottom: 12px; 
+    padding-left: 20px; 
+}
+li { 
+    margin-bottom: 4px; 
+}
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.page-break-avoid { 
+    page-break-inside: avoid; 
+}
+@media print {
+    body { background-color: #ffffff; }
+    .container { box-shadow: none; margin: 0; padding: 0; max-width: 100%; border-top: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Web Development & AI Automation Curriculum</h1>
+  <div class="subtitle">From Complete Beginner to Production-Ready Full-Stack Developer</div>
+  
+  <div class="divider"></div>
+
+  <!-- STAGE 1 -->
+  <div class="page-break-avoid">
+    <h2 class="stage-title">Stage 1: Introduction to Web Development (Foundation)</h2>
+    <div class="goal-box"><b>Goal:</b> Build a solid understanding of how the web works before writing code.</div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <h3 class="module-title">Module 1: Introduction to the Internet</h3>
+      <ul>
+        <li>What is the Internet?</li>
+        <li>How websites work</li>
+        <li>Client vs Server</li>
+        <li>Browser basics</li>
+        <li>Domains and hosting</li>
+        <li>HTTP vs HTTPS</li>
+        <li>DNS explained</li>
+      </ul>
+
+      <h3 class="module-title">Module 2: Website Fundamentals</h3>
+      <ul>
+        <li>What is a website?</li>
+        <li>What is a web application?</li>
+        <li>Static vs Dynamic websites</li>
+        <li>Types of websites</li>
+        <li>Responsive websites</li>
+        <li>Progressive Web Apps (PWA)</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="module-title">Module 3: Programming Fundamentals</h3>
+      <ul>
+        <li>What is programming?</li>
+        <li>How computers understand code</li>
+        <li>Algorithms & Flowcharts</li>
+        <li>Variables & Data types</li>
+        <li>Logical operators</li>
+      </ul>
+
+      <h3 class="module-title">Module 4: Programming Languages</h3>
+      <ul>
+        <li>HTML, CSS, JavaScript, TypeScript</li>
+        <li>Python, PHP, Java, C#, C++, Go, Rust</li>
+        <li>SQL (Structured Query Language)</li>
+        <li>Which language does what?</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="page-break-avoid">
+    <h3 class="module-title">Module 5: Web Development Careers</h3>
+    <ul>
+      <li>Frontend, Backend, and Full Stack Roles</li>
+      <li>UI/UX Designer, DevOps Engineer, QA Engineer, AI Engineer</li>
+    </ul>
+  </div>
+
+  <div class="grid-2 page-break-avoid">
+    <div>
+      <h3 class="module-title">Module 6: Development Tools</h3>
+      <ul>
+        <li>VS Code setup & Extensions</li>
+        <li>Git & GitHub environment</li>
+        <li>Chrome DevTools introduction</li>
+        <li>Node.js & npm ecosystems</li>
+        <li>AI Tools (ChatGPT, Copilot, Claude, Gemini)</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="module-title">Module 7: Modern Web Technologies</h3>
+      <ul>
+        <li>APIs & JSON structures</li>
+        <li>Databases & Authentication concepts</li>
+        <li>Cloud Computing, Hosting, & CDNs</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="project-box">
+    <strong>Stage 1 Final Project</strong>
+    Plan a website completely from scratch. Draw wireframes and map out a comprehensive technical development roadmap.
+  </div>
+
+  <!-- STAGE 2 -->
+  <h2 class="stage-title">Stage 2: Frontend Development</h2>
+  <div class="goal-box"><b>Goal:</b> Build professional, responsive websites from scratch using modern frameworks.</div>
+
+  <div class="grid-2">
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 1: HTML5</h3>
+      <ul>
+        <li>Document Architecture & Layouts</li>
+        <li>Forms, Inputs, & Validations</li>
+        <li>Tables & Media elements</li>
+        <li>Semantic HTML structures</li>
+      </ul>
+    </div>
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 2: CSS3</h3>
+      <ul>
+        <li>Selectors & Specificity</li>
+        <li>Flexbox layout alignment</li>
+        <li>CSS Grid configurations</li>
+        <li>Animations & Transitions</li>
+        <li>Mobile-First Responsive Design</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="page-break-avoid">
+    <h3 class="module-title">Module 3: JavaScript (ES6+)</h3>
+    <ul>
+      <li>Variables, Scope, and Data Types</li>
+      <li>Functions, Objects, and Arrays</li>
+      <li>Document Object Model (DOM) & Event handling</li>
+      <li>Fetch API & Asynchronous Programming (Async/Await)</li>
+    </ul>
+  </div>
+
+  <div class="grid-2">
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 4: Git & GitHub</h3>
+      <ul>
+        <li>Version control workflows</li>
+        <li>Branching, Commits, & Pull requests</li>
+        <li>Team collaboration & conflict resolution</li>
+      </ul>
+    </div>
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 5: Tailwind CSS</h3>
+      <ul>
+        <li>Utility-first design concept</li>
+        <li>Responsive breakpoints</li>
+        <li>Custom configurations & components</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 6: React</h3>
+      <ul>
+        <li>Component-based architectures</li>
+        <li>JSX rendering engine</li>
+        <li>State & Lifecycle Hooks (useState, useEffect)</li>
+      </ul>
+    </div>
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 7: Next.js</h3>
+      <ul>
+        <li>File-system routing architecture</li>
+        <li>Server-side vs Client-side rendering</li>
+        <li>Image, Font, & Script optimizations</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="page-break-avoid">
+    <h3 class="module-title">Module 8: Building Real Projects</h3>
+    <ul>
+      <li>Personal Portfolio, School Website, Church Website, Company Website, E-commerce frontend layout.</li>
+    </ul>
+  </div>
+
+  <div class="grid-2 page-break-avoid">
+    <div>
+      <h3 class="module-title">Module 9: AI for Developers</h3>
+      <ul>
+        <li>Prompt engineering for workflows</li>
+        <li>AI-assisted debugging & code review</li>
+        <li>Limitations and mitigation strategies</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="module-title">Module 10: Platform Ecosystems</h3>
+      <ul>
+        <li>GitHub, Vercel, Netlify</li>
+        <li>Cloudinary, Firebase, Supabase, Figma</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="page-break-avoid">
+    <h3 class="module-title">Module 11: Hosting & Environments</h3>
+    <ul>
+      <li>Domain names & Custom DNS adjustments</li>
+      <li>Deployments via GitHub Pages, Vercel, & Netlify</li>
+      <li>Cloudflare performance routing & SSL encryption</li>
+    </ul>
+  </div>
+
+  <div class="project-box">
+    <strong>Stage 2 Final Project</strong>
+    Build and launch a fully optimized, responsive multi-page frontend website mapped to a custom live domain.
+  </div>
+
+  <!-- STAGE 3 -->
+  <h2 class="stage-title">Stage 3: Backend & Full Stack Development</h2>
+  <div class="goal-box"><b>Goal:</b> Build complete web applications with authentication, databases, payments, and deployment.</div>
+
+  <div class="grid-2">
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 1: Backend Fundamentals</h3>
+      <ul>
+        <li>API architectures & RESTful conventions</li>
+        <li>CRUD operations mapping</li>
+        <li>Model-View-Controller (MVC) architecture</li>
+      </ul>
+    </div>
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 2 & 3: Node.js & Express.js</h3>
+      <ul>
+        <li>Node runtime and asynchronous events</li>
+        <li>Express server generation & middleware routes</li>
+        <li>Request/Response lifecycle optimization</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="page-break-avoid">
+    <h3 class="module-title">Module 4: Databases</h3>
+    <ul>
+      <li>Relational (SQL) vs Document (NoSQL) formats</li>
+      <li>Engine implementation: PostgreSQL, MongoDB</li>
+      <li>Cloud management platforms: Firestore, Supabase</li>
+    </ul>
+  </div>
+
+  <div class="grid-2">
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 5: Authentication</h3>
+      <ul>
+        <li>Secure login and registration workflows</li>
+        <li>JSON Web Tokens (JWT) & State sessions</li>
+        <li>OAuth protocols & Role-based access control (RBAC)</li>
+      </ul>
+    </div>
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 6: File Management</h3>
+      <ul>
+        <li>Image/Document upload middleware</li>
+        <li>Cloud storage buckets (Cloudinary, Firebase)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 7: Payment Integrations</h3>
+      <ul>
+        <li>Gateways: Paystack, Flutterwave, Stripe</li>
+        <li>Secure transaction validation pipelines</li>
+      </ul>
+    </div>
+    <div class="page-break-avoid">
+      <h3 class="module-title">Module 8: Messaging Engines</h3>
+      <ul>
+        <li>SMTP setups using Nodemailer & Resend</li>
+        <li>OTP verifications & password recovery triggers</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-2 page-break-avoid">
+    <div>
+      <h3 class="module-title">Module 9: Event Webhooks</h3>
+      <ul>
+        <li>Webhook architecture models</li>
+        <li>Paystack, Stripe, & GitHub events handler</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="module-title">Module 10: App Security</h3>
+      <ul>
+        <li>BCrypt password hashing layers</li>
+        <li>CORS, XSS, CSRF, & SQL injection blocks</li>
+        <li>Rate limiting middleware configuration</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-2 page-break-avoid">
+    <div>
+      <h3 class="module-title">Module 11: Real-Time Systems</h3>
+      <ul>
+        <li>WebSockets data pipelines</li>
+        <li>Live push triggers & interactive alerts</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="module-title">Module 12: Deployment & DevOps</h3>
+      <ul>
+        <li>Vercel, Railway, and Render hosting</li>
+        <li>Docker containerization foundations</li>
+        <li>Continuous Integration & Deployment (CI/CD)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="page-break-avoid">
+    <h3 class="module-title">Module 13: Capstone System Tracks</h3>
+    <ul>
+      <li>School Management Systems, ERP Solutions, Church Platforms, Booking Engines, CBT Platforms, LMS Suites.</li>
+    </ul>
+  </div>
+
+  <div class="page-break-avoid">
+    <h3 class="module-title">Module 14: Advanced AI Engineering</h3>
+    <ul>
+      <li>AI-powered coding infrastructure workflows</li>
+      <li>Consuming external AI APIs & Building autonomous agents</li>
+    </ul>
+  </div>
+
+  <div class="project-box">
+    <strong>Final Capstone Project (Graduation)</strong>
+    Build and deploy a comprehensive, production-ready enterprise full-stack platform featuring:
+    <ul>
+      <li>Optimized Frontend client interface built using Next.js</li>
+      <li>Secure Backend API managing access controls and webhooks</li>
+      <li>Structured multi-table Database (PostgreSQL / Supabase / Firestore)</li>
+      <li>Fully validated transaction gateways (Paystack/Stripe) and messaging pipelines</li>
+      <li>Comprehensive administrative dashboard featuring live system analytics</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>
