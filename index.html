@@ -2,449 +2,360 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Web Development & AI Automation Curriculum</title>
+<title>PHINEHAS GENERATION FOUNDATION - Founder's Interview</title>
 <style>
 @page { 
     size: A4; 
-    margin: 15mm; 
-    background-color: #f8fafc; 
+    margin: 18mm 16mm;
 }
 *, *::before, *::after { box-sizing: border-box; }
+
 body { 
-    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; 
     color: #334155; 
-    line-height: 1.4; 
-    font-size: 10pt; 
+    line-height: 1.6; 
+    font-size: 9.5pt; 
     margin: 0; 
     padding: 0; 
     background-color: #f8fafc;
 }
-.container { 
-    background-color: #ffffff; 
-    padding: 30px 35px; 
-    max-width: 800px; 
-    margin: 20px auto; 
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); 
-    border-top: 6px solid #0f172a;
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
 }
-h1 { 
-    font-size: 22pt; 
-    color: #0f172a; 
-    margin: 0 0 5px 0; 
-    text-align: center; 
-    text-transform: uppercase; 
-    letter-spacing: 0.5px; 
-}
-.subtitle { 
-    font-size: 10.5pt; 
-    color: #2563eb; 
-    text-align: center; 
-    margin: 0 0 20px 0; 
-    font-weight: 600; 
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-.divider {
-    border-top: 2px solid #e2e8f0;
-    margin: 20px 0;
-}
-h2.stage-title {
-    font-size: 14pt;
+
+/* Header & Banner Styles */
+.header-card {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
     color: #ffffff;
-    background-color: #0f172a;
-    padding: 6px 12px;
-    margin-top: 25px;
-    margin-bottom: 15px;
+    padding: 28px 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    position: relative;
+    border-bottom: 4px solid #6366f1;
+}
+
+.brand-badge {
+    display: inline-block;
+    background: rgba(99, 102, 241, 0.25);
+    border: 1px solid rgba(165, 180, 252, 0.4);
+    color: #e0e7ff;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 7.5pt;
+    font-weight: 600;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+h1 { 
+    font-family: 'Georgia', serif;
+    font-size: 20pt; 
+    color: #ffffff; 
+    margin: 0 0 6px 0; 
     letter-spacing: 0.5px;
-    page-break-after: avoid;
+    font-weight: 700;
 }
-h3.module-title {
+
+.subtitle { 
+    font-size: 11pt; 
+    color: #a5b4fc; 
+    margin: 0; 
+    font-weight: 300; 
+    letter-spacing: 0.3px;
+}
+
+/* Section Decorators */
+.welcome-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #6366f1;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 25px;
+}
+
+.welcome-title {
+    font-family: 'Georgia', serif;
     font-size: 11pt;
-    color: #1e3a8a;
-    border-bottom: 1px solid #bfdbfe;
-    padding-bottom: 3px;
-    margin-top: 15px;
-    margin-bottom: 8px;
-    page-break-after: avoid;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin-bottom: 6px;
 }
-.goal-box {
-    background-color: #f1f5f9;
-    border-left: 4px solid #64748b;
-    padding: 8px 12px;
-    margin-bottom: 15px;
+
+.welcome-text {
+    color: #475569;
     font-style: italic;
+    margin: 0;
 }
-.project-box {
-    background-color: #eff6ff;
-    border: 1px dashed #2563eb;
-    padding: 12px;
-    margin-top: 15px;
-    margin-bottom: 15px;
+
+/* Question Containers */
+.q-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    padding: 16px 18px;
+    box-shadow: 0 3px 6px rgba(15, 23, 42, 0.03);
     page-break-inside: avoid;
 }
-.project-box strong {
-    color: #1d4ed8;
-    text-transform: uppercase;
+
+.q-header {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.q-number {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: #ffffff;
+    font-weight: 700;
     font-size: 9pt;
-    display: block;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-block;
+    text-align: center;
+    line-height: 24px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.q-text {
+    font-family: 'Georgia', serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.4;
+}
+
+.a-box {
+    background: #fafafa;
+    border: 1.5px dashed #cbd5e1;
+    border-radius: 6px;
+    padding: 12px 14px;
+    min-height: 75px;
+    color: #94a3b8;
+    font-size: 9pt;
+}
+
+.a-label {
+    font-weight: 600;
+    color: #6366f1;
+    text-transform: uppercase;
+    font-size: 7.5pt;
+    letter-spacing: 1px;
     margin-bottom: 4px;
 }
-ul { 
-    margin-top: 0; 
-    margin-bottom: 12px; 
-    padding-left: 20px; 
+
+/* Closing Block */
+.closing-card {
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border: 1px solid #cbd5e1;
+    border-top: 3px solid #312e81;
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin-top: 25px;
+    page-break-inside: avoid;
 }
-li { 
-    margin-bottom: 4px; 
+
+.closing-header {
+    font-family: 'Georgia', serif;
+    font-size: 12pt;
+    font-weight: 700;
+    color: #1e1b4b;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 6px;
 }
-.grid-2 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
+
+.closing-body {
+    color: #334155;
+    line-height: 1.6;
 }
-.page-break-avoid { 
-    page-break-inside: avoid; 
+
+.highlight {
+    color: #4f46e5;
+    font-weight: 600;
 }
+
 @media print {
-    body { background-color: #ffffff; }
-    .container { box-shadow: none; margin: 0; padding: 0; max-width: 100%; border-top: none; }
+    body { background: #fff; }
+    .container { box-shadow: none; padding: 0; margin: 0; max-width: 100%; }
 }
 </style>
 </head>
 <body>
 
 <div class="container">
-  <h1>Web Development & AI Automation Curriculum</h1>
-  <div class="subtitle">From Complete Beginner to Production-Ready Full-Stack Developer</div>
-  
-  <div class="divider"></div>
 
-  <!-- STAGE 1 -->
-  <div class="page-break-avoid">
-    <h2 class="stage-title">Stage 1: Introduction to Web Development (Foundation)</h2>
-    <div class="goal-box"><b>Goal:</b> Build a solid understanding of how the web works before writing code.</div>
+  <!-- HEADER BANNER -->
+  <div class="header-card">
+    <span class="brand-badge">Official Leadership Interview</span>
+    <h1>PHINEHAS GENERATION FOUNDATION</h1>
+    <div class="subtitle">Founder's Vision & Impact Interview Series</div>
   </div>
 
-  <div class="grid-2">
-    <div>
-      <h3 class="module-title">Module 1: Introduction to the Internet</h3>
-      <ul>
-        <li>What is the Internet?</li>
-        <li>How websites work</li>
-        <li>Client vs Server</li>
-        <li>Browser basics</li>
-        <li>Domains and hosting</li>
-        <li>HTTP vs HTTPS</li>
-        <li>DNS explained</li>
-      </ul>
-
-      <h3 class="module-title">Module 2: Website Fundamentals</h3>
-      <ul>
-        <li>What is a website?</li>
-        <li>What is a web application?</li>
-        <li>Static vs Dynamic websites</li>
-        <li>Types of websites</li>
-        <li>Responsive websites</li>
-        <li>Progressive Web Apps (PWA)</li>
-      </ul>
-    </div>
-
-    <div>
-      <h3 class="module-title">Module 3: Programming Fundamentals</h3>
-      <ul>
-        <li>What is programming?</li>
-        <li>How computers understand code</li>
-        <li>Algorithms & Flowcharts</li>
-        <li>Variables & Data types</li>
-        <li>Logical operators</li>
-      </ul>
-
-      <h3 class="module-title">Module 4: Programming Languages</h3>
-      <ul>
-        <li>HTML, CSS, JavaScript, TypeScript</li>
-        <li>Python, PHP, Java, C#, C++, Go, Rust</li>
-        <li>SQL (Structured Query Language)</li>
-        <li>Which language does what?</li>
-      </ul>
+  <!-- WELCOME CARD -->
+  <div class="welcome-card">
+    <div class="welcome-title">Welcome & Opening Remarks</div>
+    <div class="welcome-text">
+      "Welcome to today's interview. We are delighted to have you with us today. Thank you for taking the time to share your story, your vision, and the journey behind PHINEHAS GENERATION FOUNDATION. Let's begin."
     </div>
   </div>
 
-  <div class="page-break-avoid">
-    <h3 class="module-title">Module 5: Web Development Careers</h3>
-    <ul>
-      <li>Frontend, Backend, and Full Stack Roles</li>
-      <li>UI/UX Designer, DevOps Engineer, QA Engineer, AI Engineer</li>
-    </ul>
-  </div>
-
-  <div class="grid-2 page-break-avoid">
-    <div>
-      <h3 class="module-title">Module 6: Development Tools</h3>
-      <ul>
-        <li>VS Code setup & Extensions</li>
-        <li>Git & GitHub environment</li>
-        <li>Chrome DevTools introduction</li>
-        <li>Node.js & npm ecosystems</li>
-        <li>AI Tools (ChatGPT, Copilot, Claude, Gemini)</li>
-      </ul>
+  <!-- QUESTION 1 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">1</span>
+      <span class="q-text">Please introduce yourself to our audience.</span>
     </div>
-    <div>
-      <h3 class="module-title">Module 7: Modern Web Technologies</h3>
-      <ul>
-        <li>APIs & JSON structures</li>
-        <li>Databases & Authentication concepts</li>
-        <li>Cloud Computing, Hosting, & CDNs</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="project-box">
-    <strong>Stage 1 Final Project</strong>
-    Plan a website completely from scratch. Draw wireframes and map out a comprehensive technical development roadmap.
-  </div>
-
-  <!-- STAGE 2 -->
-  <h2 class="stage-title">Stage 2: Frontend Development</h2>
-  <div class="goal-box"><b>Goal:</b> Build professional, responsive websites from scratch using modern frameworks.</div>
-
-  <div class="grid-2">
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 1: HTML5</h3>
-      <ul>
-        <li>Document Architecture & Layouts</li>
-        <li>Forms, Inputs, & Validations</li>
-        <li>Tables & Media elements</li>
-        <li>Semantic HTML structures</li>
-      </ul>
+  <!-- QUESTION 2 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">2</span>
+      <span class="q-text">You are the Founder of PHINEHAS GENERATION FOUNDATION. Can you tell us about the foundation and what inspired you to establish it in 2016?</span>
     </div>
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 2: CSS3</h3>
-      <ul>
-        <li>Selectors & Specificity</li>
-        <li>Flexbox layout alignment</li>
-        <li>CSS Grid configurations</li>
-        <li>Animations & Transitions</li>
-        <li>Mobile-First Responsive Design</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="page-break-avoid">
-    <h3 class="module-title">Module 3: JavaScript (ES6+)</h3>
-    <ul>
-      <li>Variables, Scope, and Data Types</li>
-      <li>Functions, Objects, and Arrays</li>
-      <li>Document Object Model (DOM) & Event handling</li>
-      <li>Fetch API & Asynchronous Programming (Async/Await)</li>
-    </ul>
-  </div>
-
-  <div class="grid-2">
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 4: Git & GitHub</h3>
-      <ul>
-        <li>Version control workflows</li>
-        <li>Branching, Commits, & Pull requests</li>
-        <li>Team collaboration & conflict resolution</li>
-      </ul>
+  <!-- QUESTION 3 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">3</span>
+      <span class="q-text">What was the very first program organized by the foundation? What challenges did you face in the early days, and what encouraged you to keep going?</span>
     </div>
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 5: Tailwind CSS</h3>
-      <ul>
-        <li>Utility-first design concept</li>
-        <li>Responsive breakpoints</li>
-        <li>Custom configurations & components</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="grid-2">
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 6: React</h3>
-      <ul>
-        <li>Component-based architectures</li>
-        <li>JSX rendering engine</li>
-        <li>State & Lifecycle Hooks (useState, useEffect)</li>
-      </ul>
+  <!-- QUESTION 4 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">4</span>
+      <span class="q-text">Why did you choose teenagers as the foundation's initial focus? What issues affecting young people concern you the most today?</span>
     </div>
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 7: Next.js</h3>
-      <ul>
-        <li>File-system routing architecture</li>
-        <li>Server-side vs Client-side rendering</li>
-        <li>Image, Font, & Script optimizations</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="page-break-avoid">
-    <h3 class="module-title">Module 8: Building Real Projects</h3>
-    <ul>
-      <li>Personal Portfolio, School Website, Church Website, Company Website, E-commerce frontend layout.</li>
-    </ul>
-  </div>
-
-  <div class="grid-2 page-break-avoid">
-    <div>
-      <h3 class="module-title">Module 9: AI for Developers</h3>
-      <ul>
-        <li>Prompt engineering for workflows</li>
-        <li>AI-assisted debugging & code review</li>
-        <li>Limitations and mitigation strategies</li>
-      </ul>
+  <!-- QUESTION 5 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">5</span>
+      <span class="q-text">At what point did you realize that elderly people also needed your attention? What touched your heart about their situation and inspired you to include them in the foundation's mission?</span>
     </div>
-    <div>
-      <h3 class="module-title">Module 10: Platform Ecosystems</h3>
-      <ul>
-        <li>GitHub, Vercel, Netlify</li>
-        <li>Cloudinary, Firebase, Supabase, Figma</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="page-break-avoid">
-    <h3 class="module-title">Module 11: Hosting & Environments</h3>
-    <ul>
-      <li>Domain names & Custom DNS adjustments</li>
-      <li>Deployments via GitHub Pages, Vercel, & Netlify</li>
-      <li>Cloudflare performance routing & SSL encryption</li>
-    </ul>
-  </div>
-
-  <div class="project-box">
-    <strong>Stage 2 Final Project</strong>
-    Build and launch a fully optimized, responsive multi-page frontend website mapped to a custom live domain.
-  </div>
-
-  <!-- STAGE 3 -->
-  <h2 class="stage-title">Stage 3: Backend & Full Stack Development</h2>
-  <div class="goal-box"><b>Goal:</b> Build complete web applications with authentication, databases, payments, and deployment.</div>
-
-  <div class="grid-2">
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 1: Backend Fundamentals</h3>
-      <ul>
-        <li>API architectures & RESTful conventions</li>
-        <li>CRUD operations mapping</li>
-        <li>Model-View-Controller (MVC) architecture</li>
-      </ul>
+  <!-- QUESTION 6 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">6</span>
+      <span class="q-text">Throughout your years of serving both young people and the elderly, is there a particular story or experience that has remained close to your heart?</span>
     </div>
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 2 & 3: Node.js & Express.js</h3>
-      <ul>
-        <li>Node runtime and asynchronous events</li>
-        <li>Express server generation & middleware routes</li>
-        <li>Request/Response lifecycle optimization</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="page-break-avoid">
-    <h3 class="module-title">Module 4: Databases</h3>
-    <ul>
-      <li>Relational (SQL) vs Document (NoSQL) formats</li>
-      <li>Engine implementation: PostgreSQL, MongoDB</li>
-      <li>Cloud management platforms: Firestore, Supabase</li>
-    </ul>
-  </div>
-
-  <div class="grid-2">
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 5: Authentication</h3>
-      <ul>
-        <li>Secure login and registration workflows</li>
-        <li>JSON Web Tokens (JWT) & State sessions</li>
-        <li>OAuth protocols & Role-based access control (RBAC)</li>
-      </ul>
+  <!-- QUESTION 7 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">7</span>
+      <span class="q-text">Is PHINEHAS GENERATION FOUNDATION a faith-based organization or a non-denominational NGO? How does your faith or values influence the work you do?</span>
     </div>
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 6: File Management</h3>
-      <ul>
-        <li>Image/Document upload middleware</li>
-        <li>Cloud storage buckets (Cloudinary, Firebase)</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="grid-2">
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 7: Payment Integrations</h3>
-      <ul>
-        <li>Gateways: Paystack, Flutterwave, Stripe</li>
-        <li>Secure transaction validation pipelines</li>
-      </ul>
+  <!-- QUESTION 8 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">8</span>
+      <span class="q-text">Looking back on this journey, what are some of the most important lessons you have learned?</span>
     </div>
-    <div class="page-break-avoid">
-      <h3 class="module-title">Module 8: Messaging Engines</h3>
-      <ul>
-        <li>SMTP setups using Nodemailer & Resend</li>
-        <li>OTP verifications & password recovery triggers</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="grid-2 page-break-avoid">
-    <div>
-      <h3 class="module-title">Module 9: Event Webhooks</h3>
-      <ul>
-        <li>Webhook architecture models</li>
-        <li>Paystack, Stripe, & GitHub events handler</li>
-      </ul>
+  <!-- QUESTION 9 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">9</span>
+      <span class="q-text">What message would you like to share with young people who are striving to discover their purpose and build a better future?</span>
     </div>
-    <div>
-      <h3 class="module-title">Module 10: App Security</h3>
-      <ul>
-        <li>BCrypt password hashing layers</li>
-        <li>CORS, XSS, CSRF, & SQL injection blocks</li>
-        <li>Rate limiting middleware configuration</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="grid-2 page-break-avoid">
-    <div>
-      <h3 class="module-title">Module 11: Real-Time Systems</h3>
-      <ul>
-        <li>WebSockets data pipelines</li>
-        <li>Live push triggers & interactive alerts</li>
-      </ul>
+  <!-- QUESTION 10 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">10</span>
+      <span class="q-text">If people were to remember you for just one thing, what would you want that legacy to be?</span>
     </div>
-    <div>
-      <h3 class="module-title">Module 12: Deployment & DevOps</h3>
-      <ul>
-        <li>Vercel, Railway, and Render hosting</li>
-        <li>Docker containerization foundations</li>
-        <li>Continuous Integration & Deployment (CI/CD)</li>
-      </ul>
+    <div class="a-box">
+      <div class="a-label">Response</div>
     </div>
   </div>
 
-  <div class="page-break-avoid">
-    <h3 class="module-title">Module 13: Capstone System Tracks</h3>
-    <ul>
-      <li>School Management Systems, ERP Solutions, Church Platforms, Booking Engines, CBT Platforms, LMS Suites.</li>
-    </ul>
+  <!-- QUESTION 11 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">11</span>
+      <span class="q-text">What would you say to someone who is considering volunteering, partnering with, or supporting PHINEHAS GENERATION FOUNDATION?</span>
+    </div>
+    <div class="a-box">
+      <div class="a-label">Response</div>
+    </div>
   </div>
 
-  <div class="page-break-avoid">
-    <h3 class="module-title">Module 14: Advanced AI Engineering</h3>
-    <ul>
-      <li>AI-powered coding infrastructure workflows</li>
-      <li>Consuming external AI APIs & Building autonomous agents</li>
-    </ul>
+  <!-- QUESTION 12 -->
+  <div class="q-card">
+    <div class="q-header">
+      <span class="q-number">12</span>
+      <span class="q-text">Finally, how can people connect with PHINEHAS GENERATION FOUNDATION? Please share your website and official social media handles so our audience can learn more about your work.</span>
+    </div>
+    <div class="a-box">
+      <div class="a-label">Response</div>
+    </div>
   </div>
 
-  <div class="project-box">
-    <strong>Final Capstone Project (Graduation)</strong>
-    Build and deploy a comprehensive, production-ready enterprise full-stack platform featuring:
-    <ul>
-      <li>Optimized Frontend client interface built using Next.js</li>
-      <li>Secure Backend API managing access controls and webhooks</li>
-      <li>Structured multi-table Database (PostgreSQL / Supabase / Firestore)</li>
-      <li>Fully validated transaction gateways (Paystack/Stripe) and messaging pipelines</li>
-      <li>Comprehensive administrative dashboard featuring live system analytics</li>
-    </ul>
+  <!-- CLOSING SECTION -->
+  <div class="closing-card">
+    <div class="closing-header">Closing Remarks</div>
+    <div class="closing-body">
+      <p style="margin-top:0;">
+        Thank you, <span class="highlight">Mrs. Oluwatosin Balogun Akow</span>, for sharing your inspiring journey and the vision behind <strong>PHINEHAS GENERATION FOUNDATION</strong>.
+      </p>
+      <p>
+        We appreciate your commitment to empowering young people, caring for the elderly, and building stronger communities. We wish you and the entire PHINEHAS GENERATION FOUNDATION team continued success as you transform lives and inspire hope across generations.
+      </p>
+      <p style="margin-bottom:0; font-weight:600; color:#1e1b4b;">
+        Thank you for joining us, and thank you to everyone who has watched or read this interview. Together, we can make a difference.
+      </p>
+    </div>
   </div>
 
 </div>
